@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript Array Methods</h1>
+    <script>
+  let numbers = [1,2,3,4,5,6,7,8,9,10];
+  let scores = [45, 67, 89, 34, 90, 76, 54];
+  let fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+
+  // 1. map
+  let doubledNumbers = numbers.map(num => num * 2);
+  console.log("Doubled numbers:", doubledNumbers);
+
+  // 2. filter
+  let scoresAbove60 = scores.filter(score => score > 60);
+  console.log("Scores above 60:", scoresAbove60);
+
+  // 3. reduce
+  let totalScore = scores.reduce((total, score) => total + score, 0);
+  console.log("Total score:", totalScore);
+
+  // 4. slice
+  let firstThreeFruits = fruits.slice(0, 3);
+  console.log("First three fruits:", firstThreeFruits);
+
+  // 5. splice
+  fruits.splice(2, 1, "grapes");
+  console.log("Fruits after splice:", fruits);
+
+  // 6. find
+  let firstScoreAbove80 = scores.find(score => score > 80);
+  console.log("First score above 80:", firstScoreAbove80);
+
+  // 7. forEach
+  fruits.forEach(fruit => console.log(fruit.toUpperCase()));
+
+  // 8. includes
+  let names = ['John', 'Jane', 'Mark', 'Mary'];
+  let hasMark = names.includes("Mark");
+  console.log("Mark exists:", hasMark);
+
+  // 9. sort
+  let sortedNumbers = numbers.sort((a, b) => a - b);
+  console.log("Sorted numbers:", sortedNumbers);
+
+  // 10. concat
+  let colors1 = ['red', 'blue'];
+  let colors2 = ['green', 'yellow'];
+  let combinedColors = colors1.concat(colors2);
+  console.log("Combined colors:", combinedColors);
+</script>
+
+    
+</body>
+</html>
